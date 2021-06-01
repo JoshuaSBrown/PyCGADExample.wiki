@@ -56,4 +56,6 @@ Here we have pushed the state pending to the commit shown. We can verify that th
 state, _, _ = app.getState(test_commit)
 ```
 
-This will return the state which we can verify is 'pending'
+This will return the state which we can verify is 'pending'. Assuming we passed a successful check for an open pr, our application should show up in the checks window next to all the other applications as shown below. 
+
+![status_check](./WorkingCheck.png)
